@@ -1,17 +1,7 @@
-# Build
+Instructions on how to run the frontend of CPM.
 
-The following indications will help you run the frontend of CPM.
-
-- [Flutter](#flutter)
-- [Platform build tools](#platform-build-tools)
-  - [Windows](#windows)
-  - [Android](#android)
-  - [Web](#web)
-- [Configure](#configure)
-  - [Android](#android-1)
-- [Run](#run)
-  - [Android](#android-2)
-- [Build](#build-1)
+> [!WARNING]
+> Highlights information that users should take into account, even when skimming.
 
 ## Flutter
 
