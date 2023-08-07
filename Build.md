@@ -1,8 +1,5 @@
 Instructions on how to run the frontend of CPM.
 
-> [!WARNING]
-> Highlights information that users should take into account, even when skimming.
-
 ## Flutter
 
 - Flutter SDK (stable):
