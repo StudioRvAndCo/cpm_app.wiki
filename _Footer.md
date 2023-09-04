@@ -1,5 +1,5 @@
-<center>
+<p align="center">
 
 [Studio Rv & Co](https://rvandco.fr)
 
-</center>
+</p>
