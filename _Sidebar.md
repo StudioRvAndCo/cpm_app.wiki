@@ -1,9 +1,9 @@
-**[Home](home)**
+### [Home](home)
 
 ___
 
-**[Run](run)**
+### [Run](run)
 
 ___
 
-**[Localize](localize)**
+### [Localize](localize)
