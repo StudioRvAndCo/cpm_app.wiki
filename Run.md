@@ -42,22 +42,7 @@ Instructions on how to run the frontend of CPM.
 
 ## Run
 
-- Rename the config file [config.yaml.sample](assets/config/config.yaml) to `config.yaml` and replace the URL to your API
+- Rename the config file `config.yaml.sample`, situated in `assets/config`, to `config.yaml`
+- Replace the URL and the anon key to your Supabase instance
 - Get the dependencies: `flutter pub get`
 - Run the app: `flutter run`
-
-### Android
-
-In order to allow the application to connect to an API running locally:
-
-- Android emulator:
-  - Use the API path `https://10.0.2.2:<port>/api`
-- Physical device:
-  - Use the API path `http://localhost:<port>/api`
-  - Connect your device, and identify your device name: `adb devices`
-  - Expose the port used by your API on your device: `adb -s <device name> reverse tcp:<port> tcp:<port>`
-
-## Build
-
-- Run the [build command](https://docs.flutter.dev/deployment) for the platform
-- Use the `--release` flag to create a release build
