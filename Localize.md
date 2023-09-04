@@ -2,7 +2,7 @@
 
 Translation files are located in the `assets/translations` directory.
 
-> Warning: avoid using reserved Dart words (like `new`) or special characters that can't be included in a Dart variable name (like `-`).
+> Warning: In the keys, avoid using reserved Dart words (like `new`) or special characters that can't be included in a Dart variable name (like `-`).
 
 ## Generate
 
