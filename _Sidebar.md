@@ -1,5 +1,5 @@
-## [Home](home)
+**[Home](home)**
 
-## [Run](run)
+**[Run](run)**
 
-## [Localize](localize)
+**[Localize](localize)**
