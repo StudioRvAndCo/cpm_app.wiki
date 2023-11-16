@@ -45,4 +45,13 @@ Instructions on how to run the frontend of CPM.
 - Rename the config file `config.yaml.sample`, situated in `assets/config`, to `config.yaml`
 - Replace the URL and the anon key to your Supabase instance
 - Get the dependencies: `flutter pub get`
+
+### On a device
+
 - Run the app: `flutter run`
+
+### As a server
+
+- Check your IP address with `ipconfig`
+- Run the server: `flutter run -d web-server --web-port 8080 --web-hostname <ip>`
+- Open the app in a browser on any device in the same network at the address `<ip>:8080`
