@@ -5,7 +5,7 @@ Instructions on how to run the frontend of CPM.
 - Flutter SDK (stable):
   - [Download the ZIP file](https://docs.flutter.dev/get-started/install) for your OS
   - Decompress the files somewhere
-  - Add the path to `flutter\bin` to your `Path` environment variable
+  - Add the path to `flutter/bin` to your `Path` environment variable
 
 ## Platform build tools
 
