@@ -14,7 +14,6 @@ Instructions on how to run the frontend of CPM.
 - Visual Studio Build Tools:
   - [Download the Visual Studio installer](https://visualstudio.microsoft.com/fr/downloads)
   - Install the "Desktop development with C++" workload
-  - Check "C++ ATL for latest version build tools" under Optional
 
 ### Android
 
